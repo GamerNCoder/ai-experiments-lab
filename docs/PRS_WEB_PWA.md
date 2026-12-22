@@ -20,7 +20,7 @@ Branch on every repo: **`feat/web-pwa-mobile-ready`** (pushed to `origin`).
 
 If **GitHub CLI** (`gh`) is logged in as **`rachitkumarrastogi`**, `gh pr create` / `gh pr merge` on **`GamerNCoder/*`** will fail (**must be a collaborator**) or would merge under the wrong account. **Fix:** `gh auth login` as **`GamerNCoder`**, or use a **fine-grained PAT** owned by **`GamerNCoder`** with repo access.
 
-**Git push** can still work via SSH **`github.com-gamencoder`** (Arnav’s key); that is separate from which account **`gh`** uses.
+**Git push** can still work via SSH **`github-gamencoder`** (Arnav’s key); that is separate from which account **`gh`** uses.
 
 ---
 

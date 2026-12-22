@@ -29,12 +29,12 @@ These are **repository-local** settings (stored in that repo’s `.git/config`).
 
 ## SSH: one host alias for Arnav’s GitHub (not seven keys)
 
-For **remotes of repos under `arnav/` only**, use host alias **`github.com-gamencoder`** (see your `~/.ssh/config`) so Git uses Arnav’s key. One `Host` entry covers every `GamerNCoder/<repo>` remote; you do **not** need seven separate `Host` blocks.
+For **remotes of repos under `arnav/` only**, use host alias **`github-gamencoder`** (see your `~/.ssh/config`) so Git uses Arnav’s key. One `Host` entry covers every `GamerNCoder/<repo>` remote; you do **not** need seven separate `Host` blocks.
 
 Set the remote like this (example: study planner):
 
 ```bash
-git remote add origin git@github.com-gamencoder:GamerNCoder/ai-study-planner.git
+git remote add origin git@github-gamencoder:GamerNCoder/ai-study-planner.git
 ```
 
 Same pattern for:
@@ -46,14 +46,14 @@ Same pattern for:
 - `GamerNCoder/school-clubs-livefeed`
 - `GamerNCoder/ai-experiments-lab`
 
-## Why `github.com-gamencoder` instead of `github.com`
+## Why `github-gamencoder` instead of `github.com`
 
 The default `Host github.com` entry uses your personal key. Using the **alias** forces Git to use **Arnav’s** key so pushes go as **`GamerNCoder`** without mixing identities.
 
 ## Verify SSH
 
 ```bash
-ssh -T git@github.com-gamencoder
+ssh -T git@github-gamencoder
 ```
 
 You should see a message that you authenticated as **`GamerNCoder`**.

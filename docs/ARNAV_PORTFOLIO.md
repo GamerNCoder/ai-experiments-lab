@@ -27,14 +27,14 @@ Each app includes **`MOBILE.md`**: how to extend with **Expo** while reusing sha
 
 **Scope:** That identity applies **only** to Git repos under **`arnav/<project>/`**. Other folders in `startUp` can use different accounts. Use **local** `git config` in each `arnav` repo (see [`GIT_AND_SSH.md`](./GIT_AND_SSH.md)).
 
-**SSH:** host alias **`github.com-gamencoder`** so `git push` uses Arnav’s key and **`GamerNCoder/<repo>`** remotes (see [`GIT_AND_SSH.md`](./GIT_AND_SSH.md)).
+**SSH:** host alias **`github-gamencoder`** so `git push` uses Arnav’s key and **`GamerNCoder/<repo>`** remotes (see [`GIT_AND_SSH.md`](./GIT_AND_SSH.md)).
 
 **PRs / merges:** Create and **merge** pull requests on GitHub as **`GamerNCoder`**. Use `gh` logged in as **`GamerNCoder`** if you automate PRs from the terminal — not `rachitkumarrastogi`.
 
 ### New clone workflow (per app)
 
 ```bash
-git clone git@github.com-gamencoder:GamerNCoder/<repo-name>.git
+git clone git@github-gamencoder:GamerNCoder/<repo-name>.git
 cd <repo-name>
 git config user.name "Arnav Rastogi"
 git config user.email "getarnavrastogi@gmail.com"
