@@ -1,0 +1,4 @@
+site_name: AI Experiments Lab
+docs_dir: docs
+plugins:
+- techdocs-core

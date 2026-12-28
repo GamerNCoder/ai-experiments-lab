@@ -14,6 +14,7 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: ai-experiments-lab
+  title: AI Experiments Lab
   description: AI Experiments Lab — evaluation-minded playground (Vite/React)
   annotations:
     github.com/project-slug: GamerNCoder/ai-experiments-lab
