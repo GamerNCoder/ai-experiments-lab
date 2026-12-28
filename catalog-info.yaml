@@ -1,0 +1,32 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: arnav-collegeapp
+  title: Arnav CollegeApp
+  description: Arnav CollegeApp — grouped in Backstage for ops visibility
+  annotations:
+    github.com/project-slug: GamerNCoder/ai-experiments-lab
+    backstage.io/techdocs-ref: dir:.
+spec:
+  owner: group:rastogiventuresllc
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ai-experiments-lab
+  description: AI Experiments Lab — evaluation-minded playground (Vite/React)
+  annotations:
+    github.com/project-slug: GamerNCoder/ai-experiments-lab
+    backstage.io/techdocs-ref: dir:.
+  tags:
+  - collegeapp
+  - vite
+  - react
+  links:
+  - url: https://github.com/GamerNCoder/ai-experiments-lab
+    title: GitHub
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:rastogiventuresllc
+  system: arnav-collegeapp
